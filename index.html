@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Jogadores - Introdução</title>
+    <style>
+        /* Estilos gerais para o corpo da página */
+        body {
+            font-family: 'Arial', sans-serif; /* Fonte padrão */
+            margin: 0;
+            padding: 0;
+            background-color: #000000; /* Fundo preto */
+            color: #ffffff; /* Texto branco por padrão */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Ocupa toda a altura da tela */
+            text-align: center;
+        }
+
+        /* Contêiner principal para centralizar o conteúdo */
+        .container {
+            max-width: 800px; /* Largura máxima */
+            width: 90%; /* Largura em telas menores */
+            padding: 30px; /* Espaçamento interno */
+            display: flex;
+            flex-direction: column; /* Itens empilhados verticalmente */
+            align-items: center; /* Centraliza itens horizontalmente */
+        }
+
+        /* Seção do ícone/logo */
+        .icon-section {
+            margin-bottom: 30px; /* Espaço abaixo do ícone */
+        }
+
+        .icon-wrapper {
+            width: 180px; /* Tamanho do círculo */
+            height: 180px; /* Tamanho do círculo */
+            border: 3px solid #D4AF37; /* Borda dourada */
+            border-radius: 50%; /* Transforma em círculo */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(212, 175, 55, 0.1); /* Leve tom dourado de fundo no círculo */
+        }
+
+        .icon-wrapper img {
+            max-width: 300px; /* Tamanho do ícone dentro do círculo */
+            height: auto;
+        }
+
+        /* Seção de texto descritivo */
+        .description-section h1 {
+            font-size: 2.2em; /* Tamanho do título */
+            margin-bottom: 15px; /* Espaço abaixo do título */
+            color: #D4AF37; /* Título em dourado para destaque */
+        }
+
+        .description-section p {
+            font-size: 1.15em; /* Tamanho do texto */
+            line-height: 1.7; /* Espaçamento entre linhas */
+            margin-bottom: 30px; /* Espaço abaixo do parágrafo */
+        }
+
+        /* Seção do botão de ação */
+        .cta-section .cta-button {
+            display: inline-block;
+            background-color: #ffffff; /* Fundo branco do botão */
+            color: #000000; /* Texto preto do botão */
+            padding: 15px 35px; /* Espaçamento interno */
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 5px; /* Cantos levemente arredondados */
+            transition: background-color 0.3s ease, color 0.3s ease; /* Transição suave */
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Efeito ao passar o mouse sobre o botão */
+        .cta-section .cta-button:hover {
+            background-color: #D4AF37; /* Fundo dourado ao passar o mouse */
+            color: #ffffff; /* Texto branco ao passar o mouse */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="icon-section">
+            <div class="icon-wrapper">
+                <img src="SCOUT.png" alt="Ícone de Análise">
+            </div>
+        </section>
+
+        <section class="description-section">
+            <h1>Olá, somos a Scout Hub!</h1>
+            <p>
+                Nosso trabalho é analisar jogadores sem muito reconhecimento para recomendar para clubes.
+                Descubra como podemos impulsionar carreiras e fortalecer equipes com talentos promissores.
+                Nós tambem trazemos informações, como noticias relacionadas a jogadores e clubes.
+            </p>
+        </section>
+
+        <section class="cta-section">
+            <a href="menu.html" class="cta-button">Conheça nosso trabalho</a>
+        </section>
+    </div>
+</body>
+</html>
